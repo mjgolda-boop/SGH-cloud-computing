@@ -14,7 +14,7 @@ Course materials for the Cloud Computing course at SGH Warsaw School of Economic
 | 7 | [Infrastructure as Code](lectures/07-iac) | yes |
 | 9 | [Kubernetes and HPC](lectures/09-kubernetes-hpc) | yes |
 | 10 | [Relational Databases as PaaS](lectures/10-relational-databases) | coming soon |
-| 11 | [Cloud Data Warehouses as PaaS](lectures/11-data-warehouses) | coming soon |
+| 11 | [Cloud Data Warehouses as PaaS](lectures/11-data-warehouses) | yes |
 | 12 | [Non-relational (NoSQL) Databases in the Cloud](lectures/12-nosql) | coming soon |
 | 13 | [Big Data Processing: Hadoop and Spark](lectures/13-big-data-hadoop-spark) | coming soon |
 | 14 | [Cost Optimization in Cloud Computing](lectures/14-cost-optimization) | coming soon |
@@ -35,5 +35,5 @@ lectures/NN-topic-name/
   README.md            session overview and links
   study-guide-EN.md    study material (English)
   study-guide-PL.md    study material (Polish, optional)
-  scripts/*.ipynb      example notebooks (outputs cleared before commit)
+  scripts/             example notebooks (*.ipynb, outputs cleared before commit) and demo scripts (*.sh)
 ```
