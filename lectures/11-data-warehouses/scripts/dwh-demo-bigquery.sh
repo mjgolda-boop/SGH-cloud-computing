@@ -4,8 +4,8 @@
 # =====================================================================
 #  Usage:
 #    gcloud config set project YOUR_PROJECT
-#    bash dwh_demo.sh              # step-by-step demo
-#    bash dwh_demo.sh cleanup      # deletes the dataset the demo created
+#    bash dwh-demo-bigquery.sh              # step-by-step demo
+#    bash dwh-demo-bigquery.sh cleanup      # deletes the dataset the demo created
 #
 #  Works in the free BigQuery sandbox (no credit card).
 #  The script waits for Enter after each step, so you set the pace.
@@ -280,4 +280,4 @@ say "  4. The cache and the bytes limit protect the budget."
 echo
 echo "${B}Read less, pay less.${R}"
 echo
-say "Dataset '${DATASET}' is still there. Delete it with: bash dwh_demo.sh cleanup"
+say "Dataset '${DATASET}' is still there. Delete it with: bash dwh-demo-bigquery.sh cleanup"

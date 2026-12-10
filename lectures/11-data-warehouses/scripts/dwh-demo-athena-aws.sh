@@ -4,9 +4,9 @@
 #  (AWS Academy Learner Lab does not offer Amazon Redshift)
 # =====================================================================
 #  Usage (Learner Lab terminal or AWS CloudShell, region us-east-1):
-#    bash dwh_demo_aws.sh prepare    # before class: copies the data into your S3
-#    bash dwh_demo_aws.sh            # step-by-step demo
-#    bash dwh_demo_aws.sh cleanup    # deletes the demo's tables, database and bucket
+#    bash dwh-demo-athena-aws.sh prepare    # before class: copies the data into your S3
+#    bash dwh-demo-athena-aws.sh            # step-by-step demo
+#    bash dwh-demo-athena-aws.sh cleanup    # deletes the demo's tables, database and bucket
 #
 #  Data: NOAA GHCN-Daily (a public dataset in S3, us-east-1): one year of
 #  weather readings from stations around the world, about 1 GB of CSV.
@@ -284,4 +284,4 @@ say "  4. We pay for bytes, so 'read less' means exactly 'pay less'."
 echo
 echo "${B}Read less, pay less.${R}"
 echo
-say "After class: bash dwh_demo_aws.sh cleanup"
+say "After class: bash dwh-demo-athena-aws.sh cleanup"
