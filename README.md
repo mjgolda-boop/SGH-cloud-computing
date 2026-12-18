@@ -15,7 +15,7 @@ Course materials for the Cloud Computing course at SGH Warsaw School of Economic
 | 9 | [Kubernetes and HPC](lectures/09-kubernetes-hpc) | yes |
 | 10 | [Relational Databases as PaaS](lectures/10-relational-databases) | coming soon |
 | 11 | [Cloud Data Warehouses as PaaS](lectures/11-data-warehouses) | yes |
-| 12 | [Non-relational (NoSQL) Databases in the Cloud](lectures/12-nosql) | coming soon |
+| 12 | [Non-relational (NoSQL) Databases in the Cloud](lectures/12-nosql) | yes |
 | 13 | [Big Data Processing: Hadoop and Spark](lectures/13-big-data-hadoop-spark) | coming soon |
 | 14 | [Cost Optimization in Cloud Computing](lectures/14-cost-optimization) | coming soon |
 | 15 | [Final Assessment: Project Discussion and Test](lectures/15-final-assessment) | coming soon |
